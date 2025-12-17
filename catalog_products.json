@@ -1,0 +1,103 @@
+[
+  {
+    "id": "p0001",
+    "sku": "VELOZ-SNEAKER-001",
+    "nome": "Tênis Veloz Classic",
+    "descricao": "Tênis esportivo unissex, solado em EVA, cabedal em mesh respirável. Ideal para corridas e uso diário.",
+    "categoria": "Calçados",
+    "tags": ["tênis","esportivo","unissex"],
+    "preco": 249.90,
+    "moeda": "BRL",
+    "estoque": 42,
+    "imagens": [
+      "images/products/p0001/1.jpg",
+      "images/products/p0001/2.jpg"
+    ],
+    "atributos": {
+      "cor": ["preto","branco"],
+      "tamanhos": [36,37,38,39,40,41,42]
+    },
+    "disponivel": true,
+    "peso_kg": 0.75
+  },
+  {
+    "id": "p0002",
+    "sku": "VELOZ-CAMISETA-001",
+    "nome": "Camiseta Veloz Performance",
+    "descricao": "Camiseta dry-fit com proteção UV e secagem rápida. Corte moderno.",
+    "categoria": "Roupas",
+    "tags": ["camiseta","dry-fit","masculino"],
+    "preco": 79.90,
+    "moeda": "BRL",
+    "estoque": 120,
+    "imagens": [
+      "images/products/p0002/1.jpg"
+    ],
+    "atributos": {
+      "cor": ["cinza","azul"],
+      "tamanhos": ["P","M","G","GG"]
+    },
+    "disponivel": true,
+    "peso_kg": 0.18
+  },
+  {
+    "id": "p0003",
+    "sku": "VELOZ-GARROTA-001",
+    "nome": "Garrafa Térmica Veloz 750ml",
+    "descricao": "Garrafa térmica inox com isolamento a vácuo. Mantém bebidas frias por 24h e quentes por 12h.",
+    "categoria": "Acessórios",
+    "tags": ["garrafa","termo","inox"],
+    "preco": 129.90,
+    "moeda": "BRL",
+    "estoque": 75,
+    "imagens": [
+      "images/products/p0003/1.jpg"
+    ],
+    "atributos": {
+      "cor": ["prata","preto"],
+      "capacidade_ml": 750
+    },
+    "disponivel": true,
+    "peso_kg": 0.45
+  },
+  {
+    "id": "p0004",
+    "sku": "VELOZ-BONÉ-001",
+    "nome": "Boné Veloz Snapback",
+    "descricao": "Boné com tecido leve e ajuste snapback. Logo bordado frontal.",
+    "categoria": "Acessórios",
+    "tags": ["boné","snapback","unissex"],
+    "preco": 59.90,
+    "moeda": "BRL",
+    "estoque": 200,
+    "imagens": [
+      "images/products/p0004/1.jpg"
+    ],
+    "atributos": {
+      "cor": ["preto","vermelho"]
+    },
+    "disponivel": true,
+    "peso_kg": 0.12
+  },
+  {
+    "id": "p0005",
+    "sku": "VELOZ-MOCHILA-001",
+    "nome": "Mochila Veloz Urban 20L",
+    "descricao": "Mochila com bolso para laptop 15\", compartimentos internos e acabamento resistente à água.",
+    "categoria": "Bolsas e Mochilas",
+    "tags": ["mochila","urbano","laptop"],
+    "preco": 199.90,
+    "moeda": "BRL",
+    "estoque": 34,
+    "imagens": [
+      "images/products/p0005/1.jpg",
+      "images/products/p0005/2.jpg"
+    ],
+    "atributos": {
+      "cor": ["preto","azul-marinho"],
+      "capacidade_l": 20
+    },
+    "disponivel": true,
+    "peso_kg": 0.85
+  }
+]
